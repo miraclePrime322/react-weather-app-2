@@ -45,15 +45,21 @@ const Search = ({ onSearchChange }) => {
             onChange={handleOnChange}
             loadOptions={loadOptions}
             styles={{
-                control: (base) => ({
-                    ...base,
-                    borderRadius: '8px',
-                    border: '1px solid #ccc',
-                    padding: '5px'
-                })
-            }}
-        />
-    );
+  control: (base) => ({
+    ...base,
+    borderRadius: '24px',
+    border: '1px solid rgba(0,0,0,0.1)',
+    padding: '4px 8px',
+    boxShadow: '0 2px 8px rgba(0,0,0,0.06)',
+    background: 'rgba(255,255,255,0.9)',
+  }),
+  menu: (base) => ({
+    ...base,
+    borderRadius: '16px',
+    overflow: 'hidden',
+    boxShadow: '0 8px 24px rgba(0,0,0,0.12)',
+        }),
+    }}
 };
 
 export default Search;

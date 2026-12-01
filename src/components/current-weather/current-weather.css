@@ -1,67 +1,79 @@
-.weather{
-    width: 300px;
-    border-radius: 6px;
-    box-shadow: 10px -2px 20px 2px rgb(0 0 0/ 30%);
-    color: #fff;
-    background-color: #333;
-    margin: 20px auto 0 auto;
-    padding:  0 20px 20px 20px;
+.weather {
+  width: 320px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  color: #fff;
+  background: linear-gradient(160deg, #4a90e2 0%, #2c3e50 100%);
+  margin: 30px auto 0 auto;
+  padding: 0 25px 25px 25px;
+  transition: transform 0.2s ease;
 }
 
-
-.top,.bottom{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+.weather:hover {
+  transform: translateY(-3px);
 }
 
-.city{
-    font-weight: 600;
-    font-size: 18px;
-    line-height: 1;
-    margin: 0;
-    letter-spacing: 1px;
+.top, .bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
-.weather-description{
-    font-weight: 400;
-    font-size: 14px;
-    line-height: 1;
-    margin: 0;
+.city {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 1.2;
+  margin: 0;
+  letter-spacing: 0.5px;
 }
 
-.weather-icon{
-    width: 100px;
+.weather-description {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 4px 0 0 0;
+  opacity: 0.9;
 }
 
-.temperature{
-    font-weight: 400;
-    font-size: 70px;
-    width: auto;
-    letter-spacing: -5px;
-    margin: 10px 0;
+.weather-icon {
+  width: 90px;
+  filter: drop-shadow(0 4px 8px rgba(102, 11, 11, 0.3));
 }
 
-.details{
-    width: 100%;
-    padding-left: 20px;
+.temperature {
+  font-weight: 300;
+  font-size: 72px;
+  width: auto;
+  letter-spacing: -4px;
+  margin: 10px 0;
 }
 
-.parameter-row{
-    display: flex;
-    justify-content: space-between;
+.details {
+  width: 100%;
+  padding-left: 0;
+  margin-top: 10px;
 }
 
-.parameter-label{
-    text-align: left;
-    font-weight: 400;
-    font-size: 12px;
+.parameter-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
 }
 
-.parameter-value{
-    text-align: right;
-    font-weight: 600;
-    font-size: 12px;
+.parameter-row:last-child {
+  border-bottom: none;
 }
 
+.parameter-label {
+  text-align: left;
+  font-weight: 400;
+  font-size: 13px;
+  opacity: 0.85;
+}
 
+.parameter-value {
+  text-align: right;
+  font-weight: 600;
+  font-size: 13px;
+}

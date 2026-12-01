@@ -1,63 +1,90 @@
-.container{
+.container {
   max-width: 1080px;
-  margin: 20px auto;
+  margin: 30px auto;
+  padding: 0 20px;
 }
 
 .units-switch {
   display: flex;
   justify-content: flex-end;
-  gap: 5px;
+  gap: 8px;
   margin-top: 10px;
 }
+
 .units-switch button {
-  padding: 5px 12px;
-  border: 1px solid #333;
-  background: #fff;
-  border-radius: 4px;
+  padding: 6px 16px;
+  border: none;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 20px;
   cursor: pointer;
+  font-weight: 500;
+  color: #334155;
+  transition: background 0.2s, color 0.2s;
 }
+
 .units-switch button.active {
-  background: #333;
+  background: #334155;
   color: #fff;
 }
 
-.favorites {
-  margin-top: 15px;
-  background: #f5f5f5;
-  border-radius: 8px;
-  padding: 10px 15px;
+.units-switch button:hover {
+  background: #e2e8f0;
 }
+
+.favorites {
+  margin-top: 20px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(6px);
+  border-radius: 14px;
+  padding: 12px 18px;
+}
+
 .favorites-title {
   font-weight: 700;
   font-size: 16px;
+  color: #1e293b;
 }
+
 .favorite-item {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 5px 0;
-  border-bottom: 1px solid #e0e0e0;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.08);
 }
+
 .favorite-item span {
   cursor: pointer;
+  color: #334155;
 }
+
 .favorite-item span:hover {
   text-decoration: underline;
 }
+
 .favorite-item button {
   border: none;
   background: none;
   cursor: pointer;
-  color: #c00;
-  font-size: 14px;
+  color: #ef4444;
+  font-size: 16px;
 }
 
 .fav-btn {
   display: block;
-  margin: 10px auto 0 auto;
-  padding: 6px 14px;
-  border: 1px solid #333;
-  background: #fff;
-  border-radius: 6px;
+  margin: 12px auto 0 auto;
+  padding: 8px 20px;
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 24px;
   cursor: pointer;
+  font-weight: 500;
+  color: #334155;
+  transition: background 0.2s, transform 0.15s;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.fav-btn:hover {
+  background: #fff;
+  transform: translateY(-1px);
 }

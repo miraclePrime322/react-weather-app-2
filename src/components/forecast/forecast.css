@@ -1,62 +1,74 @@
-.title{
-    font-size: 23px;
-    font-weight: 700;
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #1e293b;
 }
 
-.daily-item{
-    background-color: #f5f5f5;
-    border-radius: 15px;
-    height: 40px;
-    margin: 5px;
-    display: flex;
-    align-items: center;
-    cursor: pointer;
-    font-size: 14px;
-    padding: 5px 20px;
+.daily-item {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(8px);
+  border-radius: 16px;
+  height: 48px;
+  margin: 8px 0;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 8px 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  transition: background 0.2s ease, transform 0.15s ease;
 }
 
-.icon-small{
-    width: 40px;
+.daily-item:hover {
+  background: rgba(255, 255, 255, 0.95);
+  transform: scale(1.01);
 }
 
-.day{
-    color:#212121;
-    flex: 1 1;
-    font-weight: 600;
-    margin-left: 15px;
+.icon-small {
+  width: 42px;
 }
 
-.description{
-    flex: 1 1;
-    margin-right: 15px;
-    text-align: right;
+.day {
+  color: #1e293b;
+  flex: 1 1;
+  font-weight: 600;
+  margin-left: 16px;
 }
 
-.min-max{
-    color: #757575;
+.description {
+  flex: 1 1;
+  margin-right: 16px;
+  text-align: right;
+  color: #475569;
 }
 
-.daily-details-grid{
-    grid-row-gap: 0;
-    grid-column-gap: 15px;
-    row-gap: 0;
-    column-gap: 15px;
-    display: grid;
-    flex: 1 1;
-    grid-template-columns: auto auto;
-    padding: 5px 15px;
+.min-max {
+  color: #64748b;
+  font-weight: 500;
 }
 
-.daily-details-grid-item{
-    display: flex;
-    height: 30px;
-    justify-content: space-between;
-    align-items: center;
+.daily-details-grid {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 4px 20px;
+  padding: 10px 18px;
+}
 
+.daily-details-grid-item {
+  display: flex;
+  height: 32px;
+  justify-content: space-between;
+  align-items: center;
 }
-.daily-details-grid-item label:first-child{
-    color: #757575;
+
+.daily-details-grid-item label:first-child {
+  color: #64748b;
+  font-size: 13px;
 }
-.daily-details-grid-item label:last-child{
-    color: #212121;
+
+.daily-details-grid-item label:last-child {
+  color: #1e293b;
+  font-weight: 600;
+  font-size: 13px;
 }
